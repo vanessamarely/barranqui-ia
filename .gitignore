@@ -25,3 +25,6 @@ dist-ssr
 
 .env.local
 .env
+
+# secretos y cachés de despliegue
+.firebase/
